@@ -1,0 +1,12 @@
+# Ignore datasets & models
+processed_data/
+models/
+Searches/
+
+# Ignore cache & env
+__pycache__/
+*.pyc
+.env
+
+# OS files
+.DS_Store
